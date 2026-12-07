@@ -51,3 +51,12 @@ python -m unittest -v
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 3: AI-Powered.
+
+## Install
+
+```bash
+pip install manzi-text-summarizer
+text-summarizer --help
+```
+
+Prebuilt wheels and sdists are attached to every GitHub Release. `publish.yml` ships the package to PyPI via Trusted Publishing (no API token).
